@@ -1,0 +1,22 @@
+Dataset Information
+===================
+
+Original dataset folder:
+C:\Users\Admin\Desktop\Weed detection sk\CottonWeedDet3
+
+Final dataset used for training/testing:
+C:\Users\Admin\Desktop\Weed detection sk\CottonWeedDet3\final_dataset
+
+Final split:
+Train: 676 images and masks
+Valid: 84 images and masks
+Test: 86 images and masks
+
+Classes:
+0 = Background
+1 = Carpetweed
+2 = Morningglory
+3 = Palmer Amaranth
+
+Note:
+The dataset originally had bounding-box annotations. SAM was used to generate pseudo segmentation masks.

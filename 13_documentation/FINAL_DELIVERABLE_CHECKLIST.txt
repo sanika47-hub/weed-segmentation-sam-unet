@@ -1,0 +1,26 @@
+Final Deliverable Checklist
+===========================
+
+[DONE] Clean modular project folder
+[DONE] README.md
+[DONE] requirements.txt
+[DONE] .gitignore
+[DONE] Dataset preparation code
+[DONE] SAM mask generation code
+[DONE] U-Net model code
+[DONE] Training pipeline
+[DONE] Evaluation scripts
+[DONE] Final PyTorch model weights
+[DONE] Final ONNX model
+[DONE] ONNX verification
+[DONE] Inference demo script
+[DONE] Premium Gradio UI
+[DONE] Performance dashboard code
+[DONE] Class-wise IoU and Dice metrics
+[DONE] Confusion matrix
+[DONE] Inference speed benchmark
+
+[PENDING] Add final screenshots
+[PENDING] Add final report PDF/DOCX
+[PENDING] Add final presentation PPT
+[PENDING] Upload GitHub repository

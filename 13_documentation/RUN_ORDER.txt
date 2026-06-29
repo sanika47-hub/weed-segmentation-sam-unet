@@ -1,0 +1,12 @@
+Recommended Run Order
+=====================
+
+1. Dataset preparation
+2. Dataset loader test
+3. Model architecture check
+4. Final training
+5. Final evaluation
+6. Visual result generation
+7. ONNX export and verification
+8. Performance dashboard generation
+9. Premium Gradio UI demo

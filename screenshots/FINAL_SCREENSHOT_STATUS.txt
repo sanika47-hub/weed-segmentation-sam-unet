@@ -1,0 +1,27 @@
+Final Screenshot Verification
+=============================
+
+[MISSING] dataset_sample.png
+[OK] sam_mask_generation.png | 5370 x 1347 | 3.18 MB
+[OK] classwise_iou_dice_graph.png | 2970 x 1765 | 0.13 MB
+[OK] confusion_matrix.png | 2270 x 2028 | 0.2 MB
+[OK] normalized_confusion_matrix.png | 2272 x 2013 | 0.2 MB
+[OK] final_summary_metrics_graph.png | 2370 x 1766 | 0.08 MB
+[OK] experiment_comparison_graph.png | 2970 x 1766 | 0.1 MB
+[OK] inference_speed_graph.png | 2670 x 1766 | 0.13 MB
+[OK] final_prediction_overlay.png | 2890 x 990 | 0.39 MB
+[OK] ui_home.png | 1876 x 984 | 0.32 MB
+[MISSING] ui_prediction.png
+[OK] folder_structure.png | 310 x 485 | 0.02 MB
+
+Summary
+-------
+Required screenshots: 12
+Present screenshots: 10
+Missing/problem screenshots: 2
+
+Missing/problem screenshots:
+- dataset_sample.png
+- ui_prediction.png
+
+FINAL STATUS: FIX MISSING SCREENSHOTS BEFORE REPORT/PPT.

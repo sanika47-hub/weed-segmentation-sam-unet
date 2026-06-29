@@ -1,0 +1,30 @@
+Project Summary
+===============
+
+Title: Semantic Segmentation for Weed Detection using SAM-generated Pseudo Masks and U-Net
+
+Dataset: CottonWeedDet3
+Final dataset: 846 clean image-mask pairs
+Train: 676
+Validation: 84
+Test: 86
+
+Classes:
+0 = Background
+1 = Carpetweed
+2 = Morningglory
+3 = Palmer Amaranth
+
+Final model: U-Net
+Final PyTorch weight: best_unet_aug_earlystop_model.pth
+Final ONNX model: best_unet_aug_earlystop_model_stable.onnx
+
+Final Results:
+Overall Pixel Accuracy: 83.89%
+Mean Weed IoU: 27.79%
+Mean Weed Dice Score: 42.50%
+
+Benchmark:
+GPU: NVIDIA GeForce RTX 4070
+Best pure model FPS: 46.37 FPS
+Best time per image: 21.56 ms

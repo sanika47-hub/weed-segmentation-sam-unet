@@ -1,0 +1,42 @@
+Final Performance Dashboard Summary
+===================================
+
+Model: best_unet_aug_earlystop_model.pth
+Architecture: U-Net
+Image size: 256 x 256
+Classes: Background, Carpetweed, Morningglory, Palmer Amaranth
+
+Overall Pixel Accuracy: 0.8388888336891351
+Overall Pixel Accuracy (%): 83.88888336891351
+
+Mean Weed IoU: 0.2779300900843021
+Mean Weed IoU (%): 27.793009008430207
+
+Mean Weed Dice: 0.42497823446808286
+Mean Weed Dice (%): 42.49782344680828
+
+Class-wise Metrics:
+
+Background
+IoU: 0.8439705889804793
+Dice: 0.9153840023523431
+Precision: 0.946255535102098
+Recall: 0.8864631913984865
+
+Carpetweed
+IoU: 0.2264084299757158
+Dice: 0.36922190755032386
+Precision: 0.29365254424190773
+Recall: 0.49716329373842383
+
+Morningglory
+IoU: 0.18401438966098588
+Dice: 0.3108313400036869
+Precision: 0.26837609638114474
+Recall: 0.369243036419576
+
+Palmer Amaranth
+IoU: 0.42336745061620457
+Dice: 0.5948814558502378
+Precision: 0.5115978159998696
+Recall: 0.7105533053509827

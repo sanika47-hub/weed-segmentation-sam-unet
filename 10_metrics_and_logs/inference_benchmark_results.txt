@@ -1,0 +1,37 @@
+Inference Benchmark Results
+===========================
+
+Device: cuda
+GPU: NVIDIA GeForce RTX 4070
+Image size: 256 x 256
+Test samples: 86
+Total parameters: 31043716
+Trainable parameters: 31043716
+
+Batch size: 1
+Pure model FPS: 14.490753878583996
+Pure model ms/image: 69.0095220979433
+End-to-end FPS: 3.8695795991979036
+End-to-end ms/image: 258.42600581398625
+
+Batch size: 2
+Pure model FPS: 21.92088314552247
+Pure model ms/image: 45.618600006280246
+End-to-end FPS: 4.066110531816054
+End-to-end ms/image: 245.93527209241117
+
+Batch size: 4
+Pure model FPS: 30.05444571760043
+Pure model ms/image: 33.27294768289078
+End-to-end FPS: 4.08689920552383
+End-to-end ms/image: 244.68428256033465
+
+Batch size: 8
+Pure model FPS: 46.37430579466458
+Pure model ms/image: 21.563665112913696
+End-to-end FPS: 4.3017040555162
+End-to-end ms/image: 232.46601511735125
+
+Best pure model FPS batch size: 8
+Best pure model FPS: 46.37430579466458
+Best pure model ms/image: 21.563665112913696

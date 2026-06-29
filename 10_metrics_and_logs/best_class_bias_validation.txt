@@ -1,0 +1,7 @@
+Best validation class bias
+Format: [Background, Carpetweed, Morningglory, Palmer Amaranth]
+[0.0, 0.75, -0.25, 0.0]
+
+Pixel Accuracy: 0.7999768938337054
+Mean Weed IoU: 0.10592258721590042
+Mean Weed Dice: 0.1904139518737793

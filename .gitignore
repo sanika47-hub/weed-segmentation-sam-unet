@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+venv/
+env/
+.venv/
+
+# Keep dataset and SAM checkpoint out of GitHub
+sam_models/
+CottonWeedDet3/
+final_dataset/
+
+# OS files
+.DS_Store
+Thumbs.db

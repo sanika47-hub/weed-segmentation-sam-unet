@@ -1,0 +1,13 @@
+torch
+torchvision
+opencv-python
+pillow
+numpy
+matplotlib
+onnx
+onnxruntime
+onnxscript
+gradio
+segment-anything
+tqdm
+python-docx
